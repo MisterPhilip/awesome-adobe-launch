@@ -37,9 +37,6 @@ the list.
 
 *A few resources on migrating to Launch. Reminder that you have until [2020-10-14 to migrate from DTM](https://medium.com/launch-by-adobe/dtm-plans-for-a-sunset-3c6aab003a6f)!*
 
- * [Common DTM to Launch Migration Issues](https://techdocs.searchdiscovery.com/adobe-solutions/dtm-to-launch-migration/most-common-issues) - Search Discovery's most commonly found issues when migrating to Launch.
- * [DTM to Launch Assessment App](https://www.searchdiscovery.com/solutions/partners/adobe/adobe-launch/dtm-launch-assessment/) - Search Discovery's tool to evaluate the migration readiness of your DTM container.
- * [DTM to Launch Migration Series](https://33sticks.com/dtm-launch-migration-series-1-options-considerations/) - 33 Sticks DTM to Launch migration series.
  * [Migrating from DTM to Launch](https://medium.com/launch-by-adobe/migrating-from-dtm-to-launch-57548251a86d) - Ben Robison from Adobe covers the migration process.
 
 
@@ -55,12 +52,12 @@ the list.
 *These blogs have a primary focus on analytics, testing, and tag management. While not all entries are specific to Adobe 
 Launch, the links below are pointing to the most relevant category.*
 
- * [33 Sticks](https://33sticks.com/category/tms/) - 33Sticks, an analytics boutique, covers a wide variety of topics for Adobe Launch.
+ * [33 Sticks](https://www.33sticks.com/articles/category/Implementation) - 33Sticks, an analytics boutique, covers a wide variety of topics for Adobe Launch.
  * [Adobe Tech Blog](https://medium.com/adobetech/search?q=launch) - The official Adobe Launch blog with technical articles from the Adobe team.
  * [Analytics Demystified](https://analyticsdemystified.com/tag-management/) - Analytics Demystified, a consulting group, covers a wide variety of topics for Adobe Launch.
+ * [Concord](https://www.concordusa.com/insights) - Concord (formerly Evolytics), a consulting group, has a variety of topics for Adobe Launch including extension development articles.
  * [Datanalyst](https://www.datanalyst.info/category/web_analytics/adobe-launch/) - Julien Piccini's blog that focuses on the technical side of Adobe products, including examples on how to build Launch extensions.
  * [Digital Data Tactics](https://www.digitaldatatactics.com/index.php/category/dtm/launch/) - Jenn Kunz's blog has more technical-focused articles about Adobe Launch as well a variety of other analytics related topics.
- * [Evolytics](https://www.evolytics.com/blog/category/data-collection/) - Evolytics, a consulting group, has a variety of topics for Adobe Launch including extension development articles.
  * [Jimalytics](https://jimalytics.com/tag/adobe-launch/) - Jim Gordon's blog focuses on the technical aspects of the strategy and deployment of tag managers and analytics tools.
  * [Search Discovery](https://www.searchdiscovery.com/?s=launch) - Search Discovery, a consulting group, has a wide variety of topics for Adobe Launch.
  * [Web Analytics for Developers](https://webanalyticsfordevelopers.com/category/launch/) - Jan Exner's blog focuses on helping web developers implement Adobe Analytics, Launch, and more.
@@ -70,7 +67,6 @@ Launch, the links below are pointing to the most relevant category.*
 
 *Various services and tools that help you understand what is happening with Launch*
 
- * [Launch Library Parser](https://launch-parser.com/) - A library parser that detects potential problems, allows you to search for specific code, and see visualizations from the library's dependencies. Built by Urs Boller.
  * [reactor-downloader](https://github.com/adobe/reactor-downloader) - A command line tool for downloading a Launch property to a local directory.
  * [reactor-sync](https://github.com/adobe/reactor-sync) - A command line tool for syncing data to and from Adobe Launch to a local directory.
 
@@ -79,29 +75,27 @@ Launch, the links below are pointing to the most relevant category.*
 
 *Browser extensions that will make your life easier when deploying and troubleshooting Adobe Launch.*
 
- * [Adobe Experience Cloud](https://marketing.adobe.com/resources/help/en_US/experience-cloud-debugger/) 
-   [![Chrome](./media/chrome_16x16.png)](https://chrome.google.com/webstore/detail/adobe-experience-cloud-de/ocdmogmohccmeicdhlhhgepeaijenapj)
-   \- A multi-purpose extension that gives insights to all Adobe products on the page, including switching the environment for Adobe Launch.
+ * [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/en/docs/experience-platform/debugger/home)
+   [![Chrome](./media/chrome_16x16.png)](https://chromewebstore.google.com/detail/adobe-experience-platform/bfnnokhpnncpkdmbokanobigaccjkpob)
+   \- Formerly the Adobe Experience Cloud Debugger. A multi-purpose extension that gives insights to all Adobe products on the page, including switching the environment for Adobe Launch.
  * [dataslayer](https://dataslayer.org/) 
    [![Chrome](./media/chrome_16x16.png)](https://chrome.google.com/webstore/detail/dataslayer/ikbablmmjldhamhcldjjigniffkkjgpo) 
    [![Firefox](./media/firefox_16x16.png)](https://addons.mozilla.org/en-US/firefox/addon/dataslayer-firefox/)
    \- Debug the rules that Adobe Launch triggers.
- * [Launch and DTM Switch](https://www.searchdiscovery.com/how-we-help/technology/adobe-extensions/)
+ * [Launch and DTM Switch](https://chromewebstore.google.com/detail/launch-and-dtm-switch/nlgdemkdapolikbjimjajpmonpbpmipk)
    [![Chrome](./media/chrome_16x16.png)](https://chrome.google.com/webstore/detail/adobe-dtm-switch/nlgdemkdapolikbjimjajpmonpbpmipk?hl=en)
    \- Allows environment selection and debug toggling for both Adobe DTM & Launch.
  * [Tagtician](https://tagtician.com/)
    [![Chrome](./media/chrome_16x16.png)](https://chrome.google.com/webstore/detail/tagtician-for-adobe-dtm/hiaoiehpkillodoeillmodjcadmfmcbg)
    \- Debug Adobe DTM & Launch libraries on your site.
- * [TALES](https://chrome.google.com/webstore/detail/tagticians-adobe-launch-e/gcoendnefeheadmoidembdncjohflakd)
-   [![Chrome](./media/chrome_16x16.png)](https://chrome.google.com/webstore/detail/tagticians-adobe-launch-e/gcoendnefeheadmoidembdncjohflakd?hl=en) - Tagtician's Adobe Launch Enhancement Suite (TALES) updates the Adobe Launch UI, making it easier to navigate.
 
 
 #### Getting Help
 
 *There are several places to get help if you're stuck working with Adobe Launch.*
 
- * [Adobe Launch Developers Slack](http://join.launchdevelopers.chat/) - A Slack workspace for developers working on Launch extensions and the Launch API.
- * [Adobe Launch Forums](https://forums.adobe.com/community/experience-cloud/platform/launch) - The official Adobe Launch community forums.
+ * [Adobe Launch Developers Slack](https://docs.google.com/forms/d/e/1FAIpQLScq1m63YkDrRpvPLhzUqtfoleWiDDTTXZsSivIXRfFdlSMzpQ/viewform) - A community-run Slack workspace for developers working on Launch extensions and the Launch API. Request an invite with this form, which Adobe's extension documentation links to.
+ * [Experience League Community](https://experienceleaguecommunities.adobe.com/adobe-experience-platform-18) - Adobe's official community forum for Experience Platform, which now covers Launch (Tags).
  * [#measure Slack](https://www.measure.chat/) - A Slack workspace for all aspects of marketing technologies, including a dedicated channel for Adobe Launch.
 
 
@@ -118,7 +112,6 @@ Launch, the links below are pointing to the most relevant category.*
 
  * [Hello World](https://github.com/adobe/reactor-helloworld-extension) - A simple hello world extension.
  * [Toaster Extension](https://github.com/Aaronius/toaster) - Add toast messages to your site.
- * [Sample Launch Extension](https://github.com/PerficientDigital/Sample-Launch-Extension) - A sample launch extension using gulp and eleventy to build the views, by Perficient Digital.
  
 
 #### Extension Development Packages
@@ -143,7 +136,7 @@ Launch, the links below are pointing to the most relevant category.*
 
  * [C#](https://github.com/chancity/Adobe-Reactor-Api-CSharp)
  * [JavaScript](https://github.com/adobe/reactor-sdk-javascript)
- * [Python](https://github.com/pitchmuc/pylaunch)
+ * [Python](https://github.com/pitchmuc/launchpy)
 
 ## License
 
